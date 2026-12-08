@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cotizar Servicio | Alexandra Lima Paz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div class="contenedor nav-flex">
+      <a href="index.html" class="marca">Alexandra<span>.</span>Tech</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="cotizar.html" class="activo">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-principal">
+    <section class="bloque-pagina contenedor-angosto caja-cotizar">
+      <h1>AGENDA TU SERVICIO</h1>
+      <p class="texto-suave">Selecciona el servicio y la cantidad para calcular el valor estimado al instante.</p>
+
+      <form id="formCotizacion" class="tarjeta-limpia formulario-elegante">
+        <fieldset>
+          <legend>Información de la solicitud</legend>
+
+          <div class="fila-doble fila-dos">
+            <div class="campo">
+              <label for="nombre">Tu nombre:</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. Camila Ríos" required>
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico:</label>
+              <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+            </div>
+          </div>
+
+          <div class="fila-doble fila-dos">
+            <div class="campo">
+              <label for="tipoServicio">Servicio requerido:</label>
+              <select id="tipoServicio" name="tipoServicio">
+                <optgroup label="Mantenimiento y Soporte">
+                  <option value="60000">Mantenimiento Preventivo ($60.000)</option>
+                  <option value="95000">Formateo + Respaldo ($95.000)</option>
+                </optgroup>
+                <optgroup label="Programación Web">
+                  <option value="250000">Página Web Portafolio ($250.000)</option>
+                  <option value="480000">Aplicación Web Interactiva ($480.000)</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="cantidad">Cantidad (equipos / módulos):</label>
+              <input type="number" id="cantidad" name="cantidad" value="1" min="1" max="20">
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="ciudad">Ciudad o modalidad:</label>
+            <input list="listaCiudades" id="ciudad" name="ciudad" placeholder="Selecciona o escribe">
+            <datalist id="listaCiudades">
+              <option value="Cali">
+              <option value="Remoto / En la nube">
+              <option value="Bogotá">
+              <option value="Medellín">
+            </datalist>
+          </div>
+
+          <div class="campo">
+            <label for="detalles">Descripción breve:</label>
+            <textarea id="detalles" name="detalles" rows="3" placeholder="Cuéntame detalles de tu computador o página web..."></textarea>
+          </div>
+
+          <div class="caja-total total-box">
+            <span>Total estimado:</span>
+            <output id="resultadoCotizacion" for="tipoServicio cantidad">$60.000 COP</output>
+          </div>
+
+          <button type="submit" class="btn-primario btn-rosa btn-ancho btn-full">Enviar solicitud a Alexandra</button>
+        </fieldset>
+      </form>
+      <p id="mensajeConfirmacion" class="mensaje-exito" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <address>
+        <strong>Alexandra Lima Paz</strong> • Ing. de Sistemas • <a href="mailto:alexalima140@gmail.com">alexalima140@gmail.com</a> • Cali, Colombia
+      </address>
+      <small>&copy; <span id="anioActual"></span> Alexandra Lima Paz</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre mí | Alexandra Lima Paz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div class="contenedor nav-flex">
+      <a href="index.html" class="marca">Alexandra<span>.</span>Tech</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-mi.html" class="activo">Sobre mí</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="cotizar.html">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-principal">
+    <section class="hero-dos-cols">
+      <div class="hero-texto">
+        <h1>SOBRE MÍ</h1>
+        <p>
+          Soy estudiante de Ingeniería de Sistemas. Me gusta resolver problemas reales combinando programación web y soporte técnico ordenado y confiable.
+        </p>
+        <p>
+          Trabajo con HTML5, CSS3, JavaScript y Java, cuidando tanto la estética como el buen funcionamiento de cada entrega.
+        </p>
+        <div class="botones-hero">
+          <button id="btnGarantia" class="btn-rosa" type="button">Ver garantía</button>
+          <a href="cotizar.html" class="btn-dorado">Contactar</a>
+        </div>
+      </div>
+
+      <figure class="tarjeta-limpia">
+        <canvas id="graficoRendimiento" width="320" height="145" aria-label="Gráfico de tiempo de arranque"></canvas>
+        <figcaption>Tiempo de arranque antes y después del mantenimiento preventivo.</figcaption>
+      </figure>
+    </section>
+
+    <hr class="separador divisor">
+
+    <section class="seccion-tarjetas">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Atiendes en Cali y de forma remota?</summary>
+        <p>Sí, coordinamos el soporte de equipos en Cali y el desarrollo o publicación de páginas web en la nube.</p>
+      </details>
+      <details>
+        <summary>¿Cómo se entrega una página web en la nube?</summary>
+        <p>Se sube a un hosting en la nube con enlace público (<del>HTTP</del> <ins>HTTPS</ins>) listo para compartir.</p>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="modalGarantia">
+    <h3>Garantía de Servicio</h3>
+    <p>Los mantenimientos cuentan con <strong>30 días de garantía</strong> y los proyectos web se entregan funcionando en la nube.</p>
+    <button id="cerrarModal" class="btn-rosa" type="button">Entendido</button>
+  </dialog>
+
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <address>
+        <strong>Alexandra Lima Paz</strong> • Ing. de Sistemas • <a href="mailto:alexalima140@gmail.com">alexalima140@gmail.com</a> • Cali, Colombia
+      </address>
+      <small>&copy; <span id="anioActual"></span> Alexandra Lima Paz</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

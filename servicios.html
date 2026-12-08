@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios y Tarifas | Alexandra Lima Paz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div class="contenedor nav-flex">
+      <a href="index.html" class="marca">Alexandra<span>.</span>Tech</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a href="servicios.html" class="activo">Servicios</a></li>
+          <li><a href="cotizar.html">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-principal">
+    <section class="bloque-pagina seccion-tarjetas">
+      <div class="encabezado-seccion cabecera-filtros">
+        <h1>SERVICIOS DISPONIBLES</h1>
+        <div class="filtros" role="group" aria-label="Filtrar por categoría">
+          <button class="btn-filtro activo" data-categoria="todos" type="button">Todos</button>
+          <button class="btn-filtro" data-categoria="programacion" type="button">Programación</button>
+          <button class="btn-filtro" data-categoria="mantenimiento" type="button">Mantenimiento</button>
+        </div>
+      </div>
+
+      <div id="contenedorServicios" class="grid-servicios grid-tres"></div>
+    </section>
+
+    <hr class="separador divisor">
+
+    <section class="bloque-pagina seccion-tarjetas">
+      <h2>TABLA DE TARIFAS</h2>
+      <div class="tabla-contenedor tabla-wrap">
+        <table>
+          <colgroup>
+            <col span="1">
+            <col span="2">
+            <col span="1">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Servicio</th>
+              <th>Incluye</th>
+              <th>Tiempo de entrega</th>
+              <th>Inversión desde</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Mantenimiento Preventivo</strong></td>
+              <td>Limpieza interna, cambio de pasta térmica y optimización del <abbr title="Sistema Operativo">SO</abbr></td>
+              <td>Mismo día</td>
+              <td>$60.000</td>
+            </tr>
+            <tr>
+              <td><strong>Formateo + Respaldo</strong></td>
+              <td>Copia de seguridad, instalación limpia y programas esenciales</td>
+              <td>24 horas</td>
+              <td>$95.000</td>
+            </tr>
+            <tr>
+              <td><strong>Página Web Portafolio</strong></td>
+              <td>Diseño adaptable, estética personalizada y despliegue en la nube</td>
+              <td>3 a 5 días</td>
+              <td>$250.000</td>
+            </tr>
+            <tr>
+              <td><strong>Aplicación Web a Medida</strong></td>
+              <td>Lógica interactiva en JavaScript, formularios y paneles dinámicos</td>
+              <td>1 a 2 semanas</td>
+              <td>$480.000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">* 10% de descuento al solicitar 3 o más equipos/módulos.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="centro-cta">
+        <a href="cotizar.html" class="btn-primario btn-rosa">Ir a cotizar mi servicio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <address>
+        <strong>Alexandra Lima Paz</strong> • Ing. de Sistemas • <a href="mailto:alexalima140@gmail.com">alexalima140@gmail.com</a> • Cali, Colombia
+      </address>
+      <small>&copy; <span id="anioActual"></span> Alexandra Lima Paz</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

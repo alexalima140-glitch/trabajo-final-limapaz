@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Alexandra Lima Paz, estudiante de Ingeniería de Sistemas en Cali: desarrollo web y mantenimiento de equipos.">
+  <title>Inicio | Alexandra Lima Paz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div class="contenedor nav-flex">
+      <a href="index.html" class="marca">Alexandra<span>.</span>Tech</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu-nav">
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="cotizar.html">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-principal">
+    <section class="hero-card hero-dos-cols">
+      <div class="hero-info">
+        <h1>ALEXANDRA LIMA PAZ</h1>
+        <p class="subtitulo">
+          Soy estudiante de Ingeniería de Sistemas en Cali, Colombia. Me especializo en Desarrollo Web y Mantenimiento de Equipos de Computación, ayudo a personas y emprendimientos a tener presencia profesional en la nube y mantener sus computadores rápidos y seguros.
+        </p>
+        <div class="grupo-botones botones-hero">
+          <a href="servicios.html" class="btn-primario btn-rosa">Explorar servicios</a>
+          <a href="cotizar.html" class="btn-dorado">Solicitar cotización</a>
+          <button id="btnGarantia" class="btn-texto" type="button">Ver garantía →</button>
+        </div>
+      </div>
+
+      <figure class="marco-foto-perfil hero-visual">
+        <img src="img/perfil.jpg" alt="Alexandra Lima Paz, estudiante de Ingeniería de Sistemas">
+      </figure>
+    </section>
+
+    <hr class="separador divisor">
+
+   <section class="accesos-rapidos seccion-tarjetas">
+      <article class="mini-card">
+        <div>
+          <img src="img/desarrollo-web.jpg" alt="Desarrollo Web en la Nube" class="img-card">
+          <h3>💻 Desarrollo Web en la Nube</h3>
+          <p>Páginas web modernas, responsivas e interactivas listas para compartir mediante enlace público.</p>
+        </div>
+        <a href="servicios.html">Ver detalles →</a>
+      </article>
+
+      <article class="mini-card">
+        <div>
+          <img src="img/soporte-tecnico.png" alt="Soporte y Mantenimiento" class="img-card">
+          <h3>🛠️ Soporte y Mantenimiento</h3>
+          <p>Limpieza física preventiva, cambio de pasta térmica, formateo y optimización de rendimiento.</p>
+        </div>
+        <a href="servicios.html">Ver tarifas →</a>
+      </article>
+
+      <article class="mini-card tarjeta-centrada-abajo">
+        <div>
+          <img src="img/cotizador-web.jpg" alt="Cotizador Instantáneo" class="img-card">
+          <h3>📊 Cotizador Instantáneo</h3>
+          <p>Calcula el valor estimado de tu proyecto web o mantenimiento de equipos en segundos.</p>
+        </div>
+        <a href="cotizar.html">Calcular ahora →</a>
+      </article>
+    </section>
+  </main>
+
+  <dialog id="modalGarantia">
+    <h3>Compromiso y Garantía</h3>
+    <p>Todos los servicios de mantenimiento incluyen <strong>30 días de garantía</strong> y los sitios web se entregan funcionando en la nube con acompañamiento inicial.</p>
+    <button id="cerrarModal" class="btn-primario btn-rosa" type="button">Entendido</button>
+  </dialog>
+
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <address>
+        <strong>Alexandra Lima Paz</strong> • Ing. de Sistemas • <a href="mailto:alexalima140@gmail.com">alexalima140@gmail.com</a> • Cali, Colombia
+      </address>
+      <small>&copy; <span id="anioActual"></span> Alexandra Lima Paz</small>
+    </div>
+  </footer>
+
+  <noscript>Activa JavaScript para disfrutar de todas las funciones interactivas del portafolio.</noscript>
+  <script src="script.js"></script>
+</body>
+</html>
